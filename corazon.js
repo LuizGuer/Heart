@@ -4,7 +4,7 @@ const phrases = [
     "Cada día contigo es maravilloso.",
     "Tu sonrisa ilumina mis días.",
     "Me haces mejor persona.",
-    "Siempre eres mi primer pensamiento al despertar ❤️.",
+    "Eres mi primer pensamiento al despertar ❤️.",
     "Eres el latido de mi corazón ❤️.",
     "A donde sea pero juntos ❤️.",
     "A tu laso soy la persona más feliz ❤️",
