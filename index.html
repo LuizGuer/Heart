@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corazón de Frases</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="estilo.css">
+    <style>
+        
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+    <!-- Contenedor principal de la aplicación -->
+    <div id="app" class="relative w-full h-full flex flex-col justify-center items-center">
+
+        <!-- Contenedor del reproductor de música -->
+        <div class="music-player">
+            <h4>Te dedico esta cancion ❤️:</h4>
+            <h4>Can't Help Falling In Love</h4>
+            <div class="player-controls">
+                <button id="play-pause-btn" class="play-pause-btn">
+                    <!-- Icono de Play (SVG) -->
+                    <svg id="play-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                    <!-- Icono de Pause (SVG) -->
+                    <svg id="pause-icon" viewBox="0 0 24 24" fill="currentColor" style="display: none;">
+                        <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                    </svg>
+                </button>
+                <input type="range" id="progress-bar" class="progress-bar" value="0">
+            </div>
+            <audio id="audio-player">
+                <source src="audio/Elvis Presley - Can't Help Falling In Love.mp3" type="audio/mp3">
+                Tu navegador no soporta el elemento de audio.
+            </audio>
+        </div>
+
+        <!-- Contenedor del corazón -->
+        <div class="heart-container" id="heart-container">
+            <!-- La imagen del corazón -->
+            <img src="img/Corazon.png" alt="Corazón" id="heart" class="heart-image">
+        </div>
+    </div>
+    
+    <script src="corazon.js"></script>
+</body>
+</html>
